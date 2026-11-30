@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: baldi-online-lobby
+    runtime: python
+    plan: free
+    buildCommand: python -m compileall -q master_server.py
+    startCommand: python master_server.py
+    healthCheckPath: /health
